@@ -335,3 +335,94 @@ input {
 .footer__social--link {
     padding: 24px;
 }
+
+/*Responsiveness*/
+
+@media (max-width: 1280px) {
+    .movie {
+        width: calc(50% - 20px);
+    }
+
+    .searchbar__title--find {
+        font-size: 44px;
+    }
+
+    .searchbar__subtitle--find {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .nav__wrapper {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .movie {
+        width: calc(50% - 20px);
+    }
+
+    input,
+    .filter {
+        width: 260px;
+    }
+}
+
+@media (max-width: 768px) {
+    .movie {
+        width: 100%;
+    }
+
+    .searchbar__title--find {
+        font-size: 36px;
+        text-align: center;
+    }
+
+    .searchbar__subtitle--find {
+        font-size: 22px;
+    }
+
+    .btn__and__form--find {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .search__btn--find {
+        margin-left: 0;
+    }
+
+    .btn__and__form--find {
+    flex-wrap: wrap;
+    justify-content: center;
+}
+}
+
+@media (max-width: 640px) {
+    .nav__links {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .searchbar__title--find {
+        font-size: 30px;
+    }
+
+    .searchbar__subtitle--find {
+        font-size: 18px;
+    }
+
+    input,
+    .filter {
+        width: 220px;
+    }
+
+    footer {
+        padding: 32px 0;
+    }
+
+    .btn__and__form--find {
+    flex-wrap: wrap;
+    justify-content: center;
+}
+}
